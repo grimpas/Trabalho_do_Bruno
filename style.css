@@ -1,0 +1,28 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #cecece;
+}
+.inputs {
+  display: flex;
+  justify-content: center;
+}
+.buttons {
+  margin: 20px 0;
+}
+.btn {
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 2px;
+  border: none;
+}
+.ipt {
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 2px;
+  border: none;
+}
